@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Загрузка...</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: white; /* Начальный белый фон */
+            transition: background-color 0.1s ease; /* Быстрая смена фона */
+            font-family: 'Courier New', Courier, monospace;
+            overflow: hidden;
+        }
+
+        #message {
+            display: none; /* Скрыто по умолчанию */
+            color: #ff0000; /* Красный цвет текста */
+            font-size: 3rem;
+            text-align: center;
+            font-weight: bold;
+            text-transform: uppercase;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="message">Вас взломали.<br>Вам пиздец.</div>
+
+    <script>
+        // Ждем 3 секунды (3000 миллисекунд)
+        setTimeout(() => {
+            document.body.style.backgroundColor = "black"; // Меняем фон на черный
+            const msg = document.getElementById('message');
+            msg.style.display = "block"; // Показываем надпись
+            
+            // Можно добавить звук системной ошибки, если захочешь
+        }, 3000);
+    </script>
+</body>
+</html>
